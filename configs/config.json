@@ -1,0 +1,33 @@
+{
+  "model_name": "/projects/xp002/models/bert-base-uncased",
+  "num_labels": 2,
+  "max_length": 512,
+  "batch_size": 16,
+  "learning_rate": 2e-5,
+  "num_epochs": 20,
+  "warmup_steps": 500,
+  "val_split": 0.2,
+  "num_workers": 4,
+  "device": "auto",
+  "data_path": "./data",
+  "model_save_path": "./models",
+  "results_path": "./results",
+  "seed": 42,
+  "gradient_accumulation_steps": 1,
+  "max_grad_norm": 1.0,
+  "weight_decay": 0.01,
+  "adam_epsilon": 1e-8,
+  "save_steps": 500,
+  "eval_steps": 500,
+  "logging_steps": 100,
+  "early_stopping_patience": 3,
+  "early_stopping_min_delta": 0.00001,
+  "use_early_stopping": true,
+  "use_mixed_precision": false,
+  "fp16": false,
+  "use_tensorboard": true,
+  "tensorboard_log_dir": "./logs/tensorboard",
+  "tensorboard_log_interval": 10
+}
+
+
